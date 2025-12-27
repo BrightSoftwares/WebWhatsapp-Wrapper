@@ -16,3 +16,12 @@ docs/_build
 *.sublime-*
 .vscode
 geckodriver.log
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+.env

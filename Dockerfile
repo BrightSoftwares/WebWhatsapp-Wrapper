@@ -5,6 +5,7 @@ FROM python:3.8
 WORKDIR /app
 
 # COPY requirements to /app dir
+ADD requirements /app/requirements
 COPY requirements.txt /app
 
 # Install any needed packages specified in base.txt
